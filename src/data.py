@@ -86,7 +86,6 @@ def base_transform(img_size: Optional[int] = None) -> transforms.Compose:
         ]
     )
 
-
 def classifier_train_transform(mean, std, img_size: Optional[int] = None):
     """Augmented + normalised pipeline for training the classifier only."""
     s = img_size or config.IMG_SIZE
@@ -100,7 +99,6 @@ def classifier_train_transform(mean, std, img_size: Optional[int] = None):
             transforms.Normalize(mean, std),
         ]
     )
-
 
 def classifier_eval_transform(mean, std, img_size: Optional[int] = None):
     """Deterministic normalised pipeline for validation/test of the classifier."""
